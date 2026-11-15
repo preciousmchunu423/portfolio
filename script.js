@@ -17,7 +17,7 @@ primaryNavigation.addEventListener("click", (event) => {
 });
 
 const main = document.querySelector("main");
-const sectionOrder = ["about", "projects", "skills", "certificates", "cv", "contact"];
+const sectionOrder = ["about", "projects", "skills", "certificates", "contact"];
 sectionOrder.forEach((sectionId) => {
   const section = document.getElementById(sectionId);
   if (!section) {
