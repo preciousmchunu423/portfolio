@@ -619,7 +619,7 @@ h1 {
 
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.4rem;
 }
 
@@ -693,48 +693,41 @@ h1 {
 }
 
 .project-screenshots {
-  margin-top: clamp(2.5rem, 5vw, 4.5rem);
-}
-
-.project-screenshots .section-heading {
-  margin-bottom: 1.5rem;
-}
-
-.project-screenshots .section-heading h3 {
-  margin: 0 0 0.6rem;
-  font-size: clamp(1.5rem, 3vw, 2.2rem);
-}
-
-.project-screenshots .section-heading > p:last-child {
-  margin-bottom: 0;
-  color: var(--muted);
+  min-width: 0;
+  margin-top: 0.65rem;
 }
 
 .screenshot-grid {
-  display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  align-items: start;
-  gap: 1rem;
+  display: flex;
+  gap: 0.75rem;
+  overflow-x: auto;
+  padding-bottom: 0.65rem;
+  scroll-snap-type: x mandatory;
 }
 
 .project-screenshot {
-  grid-column: span 2;
+  flex: 0 0 clamp(12rem, 44%, 18rem);
   min-width: 0;
   margin: 0;
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 1rem;
   background: var(--panel);
+  scroll-snap-align: start;
 }
 
-.project-screenshot:nth-child(-n + 2) {
-  grid-column: span 3;
+.project-screenshot a {
+  display: grid;
+  height: 13rem;
+  place-items: center;
+  background: #f4f5f4;
 }
 
 .project-screenshot img {
   display: block;
   width: 100%;
-  height: auto;
+  height: 100%;
+  object-fit: contain;
 }
 
 .project-screenshot figcaption {
@@ -1067,15 +1060,6 @@ h1 {
     gap: 1rem;
   }
 
-  .screenshot-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .project-screenshot,
-  .project-screenshot:nth-child(-n + 2) {
-    grid-column: auto;
-  }
-
   .project-card {
     padding: 1.3rem;
   }
@@ -1192,8 +1176,8 @@ h1 {
     grid-template-columns: 1fr;
   }
 
-  .screenshot-grid {
-    grid-template-columns: 1fr;
+  .project-screenshot {
+    flex-basis: min(78%, 18rem);
   }
 
   .featured-project {
