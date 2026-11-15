@@ -666,6 +666,22 @@ h1 {
   color: var(--soft);
 }
 
+.project-card .project-contributions {
+  margin: 0 0 0.4rem;
+  padding-left: 1.15rem;
+  color: var(--muted);
+  font-size: clamp(0.92rem, 1.05vw, 1.04rem);
+  line-height: 1.55;
+}
+
+.project-contributions li + li {
+  margin-top: 0.75rem;
+}
+
+.project-contributions strong {
+  color: var(--text);
+}
+
 .project-card .tag-list {
   margin-top: auto;
   padding-top: 0.65rem;
@@ -674,6 +690,57 @@ h1 {
 .project-link {
   align-self: flex-start;
   margin-top: 1.25rem;
+}
+
+.project-screenshots {
+  margin-top: clamp(2.5rem, 5vw, 4.5rem);
+}
+
+.project-screenshots .section-heading {
+  margin-bottom: 1.5rem;
+}
+
+.project-screenshots .section-heading h3 {
+  margin: 0 0 0.6rem;
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+}
+
+.project-screenshots .section-heading > p:last-child {
+  margin-bottom: 0;
+  color: var(--muted);
+}
+
+.screenshot-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  align-items: start;
+  gap: 1rem;
+}
+
+.project-screenshot {
+  grid-column: span 2;
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: var(--panel);
+}
+
+.project-screenshot:nth-child(-n + 2) {
+  grid-column: span 3;
+}
+
+.project-screenshot img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.project-screenshot figcaption {
+  padding: 0.8rem 1rem;
+  color: var(--muted);
+  font-size: 0.85rem;
 }
 
 .skills-grid {
@@ -1000,6 +1067,15 @@ h1 {
     gap: 1rem;
   }
 
+  .screenshot-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .project-screenshot,
+  .project-screenshot:nth-child(-n + 2) {
+    grid-column: auto;
+  }
+
   .project-card {
     padding: 1.3rem;
   }
@@ -1113,6 +1189,10 @@ h1 {
   }
 
   .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .screenshot-grid {
     grid-template-columns: 1fr;
   }
 

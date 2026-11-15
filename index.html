@@ -9,8 +9,8 @@
       content="Portfolio and CV of Precious Mchunu, an IT student graduating in 2026."
     >
     <title>Precious Mchunu | Portfolio</title>
-    <link rel="stylesheet" href="styles.css?v=portfolio-3">
-    <script src="script.js?v=portfolio-3" defer></script>
+    <link rel="stylesheet" href="styles.css?v=portfolio-4">
+    <script src="script.js?v=portfolio-4" defer></script>
   </head>
   <body>
     <header class="site-header">
@@ -157,9 +157,11 @@
                 A parent and teacher communication portal for a primary school, with a Flutter
                 mobile app and an ASP.NET Core web app sharing one Supabase backend.
               </p>
-              <p class="project-detail">
-                My role: database design from the ERD in Supabase, and Flutter screens.
-              </p>
+              <ul class="project-contributions">
+                <li><strong>Database Architecture:</strong> Designed the relational schema in Supabase and implemented <strong>Row Level Security (RLS)</strong> so parents can only query their own child's data.</li>
+                <li><strong>Secure Linking System:</strong> Built a <strong>Verification Code system</strong> using PostgreSQL RPCs to automate parent-child linking, remove manual admin approval and prevent duplicate profiles.</li>
+                <li><strong>Mobile Development:</strong> Developed the Flutter parent app, including the registration flow, attendance summary and real-time behavioural tracking dashboard.</li>
+              </ul>
               <ul class="tag-list">
                 <li>Flutter</li>
                 <li>Dart</li>
@@ -191,6 +193,36 @@
               </ul>
               <a class="button button-outline project-link" href="https://github.com/avhasei47/GROUP_W" target="_blank" rel="noreferrer">View group repository</a>
             </article>
+          </div>
+
+          <div class="project-screenshots" aria-labelledby="skool-comm-screenshots-title">
+            <div class="section-heading">
+              <p class="eyebrow">Web and mobile app</p>
+              <h3 id="skool-comm-screenshots-title">Skool-Comm screenshots</h3>
+              <p>A look at the school portal and Flutter app.</p>
+            </div>
+            <div class="screenshot-grid">
+              <figure class="project-screenshot">
+                <img src="assets/projects/skool-comm/behavioural-points-web.png" alt="Skool-Comm web portal showing the behavioural points entry form and learner behaviour sheet">
+                <figcaption>Web portal · Behavioural points</figcaption>
+              </figure>
+              <figure class="project-screenshot">
+                <img src="assets/projects/skool-comm/announcements-web.png" alt="Skool-Comm web portal showing the announcement form and recent announcements">
+                <figcaption>Web portal · Announcements</figcaption>
+              </figure>
+              <figure class="project-screenshot">
+                <img src="assets/projects/skool-comm/behavioural-points-mobile.png" alt="Skool-Comm mobile app showing a learner's behavioural points and offence history">
+                <figcaption>Mobile app · Behavioural points</figcaption>
+              </figure>
+              <figure class="project-screenshot">
+                <img src="assets/projects/skool-comm/messages-mobile.png" alt="Skool-Comm mobile app showing the school messages inbox">
+                <figcaption>Mobile app · Messages</figcaption>
+              </figure>
+              <figure class="project-screenshot">
+                <img src="assets/projects/skool-comm/reminders-mobile.png" alt="Skool-Comm mobile app showing an upcoming school graduation reminder">
+                <figcaption>Mobile app · Reminders</figcaption>
+              </figure>
+            </div>
           </div>
         </div>
       </section>
