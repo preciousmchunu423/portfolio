@@ -1,393 +1,419 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#100915">
-    <meta
-      name="description"
-      content="Precious Mchunu is a final-year IT student focused on secure full-stack applications, database design, backend development and Flutter."
-    >
-    <title>Precious Mchunu | Portfolio</title>
-    <link rel="stylesheet" href="styles.css?v=portfolio-5">
-    <script src="script.js?v=portfolio-4" defer></script>
-  </head>
-  <body>
-    <header class="site-header">
-      <a class="brand" href="#home" aria-label="Precious Mchunu, home">
-        <span class="brand-mark">PM</span>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Precious Mchunu - Final-year IT student, software developer and technology enthusiast.">
+  <title>Precious Mchunu | Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- ICON LIBRARY -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0z"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="currentColor" stroke="none"/><path d="m3.5 7.5 8.5 6 8.5-6" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="mail-flap"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="wrap nav-row">
+      <a class="brand" href="#home" aria-label="Precious Mchunu home">
+        <span class="brand-mark"><b>P</b><i>M</i></span>
         <span class="brand-name">Precious Mchunu</span>
       </a>
 
-      <button
-        class="menu-toggle"
-        type="button"
-        aria-expanded="false"
-        aria-controls="primary-navigation"
-        aria-label="Open navigation menu"
-      >
-        <span></span>
-        <span></span>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu">
+        <span></span><span></span>
       </button>
 
-      <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#certificates">Certificates</a>
-        <a class="button button-outline cv-link" href="PreciousMchunuCV.pdf" download>Download CV</a>
-        <a href="#contact">Get in touch</a>
+      <nav class="primary-nav" id="primary-nav">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#about">About Me</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#certificates">Certificates</a>
+        <a class="nav-link" href="#contact">Contact</a>
+        <a class="btn btn-dark nav-cta" href="PreciousMchunuCV.pdf" download>
+          <svg class="ic" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download CV
+        </a>
       </nav>
-    </header>
+    </div>
+  </header>
 
-    <main>
-      <section class="screen home-screen" id="home" aria-labelledby="home-title">
-        <div class="home-content">
-          <div class="hero-copy">
-            <p class="eyebrow">Hello, I am</p>
-            <h1 id="home-title">Precious<br><span class="gradient-text">Mchunu</span></h1>
-            <p class="role-line">Software Development / IT Support / Networking</p>
-            <p class="intro-copy">
-              I am a final-year IT student who loves building secure, full-stack applications.
-              I focus on clean database design, robust backend logic, and intuitive mobile
-              interfaces. I am looking for a graduate role where I can apply my skills in C#,
-              ASP.NET Core, and Flutter to real-world business problems.
-            </p>
-            <ul class="tag-list hero-tags" aria-label="Technologies">
-              <li>C#</li>
-              <li>ASP.NET Core</li>
-              <li>Flutter</li>
-              <li>Dart</li>
-              <li>Supabase</li>
-            </ul>
-            <div class="hero-actions">
-              <a class="button button-primary" href="#projects">View my projects</a>
-              <a class="button button-outline" href="#contact">Get in touch</a>
-            </div>
-            <div class="hero-links">
-              <a href="https://github.com/preciousmchunu423" target="_blank" rel="noreferrer">github.com/preciousmchunu423</a>
-              <a href="mailto:preciousmchunu423@gmail.com">preciousmchunu423@gmail.com</a>
-            </div>
+  <main>
+
+    <!-- ================= HOME ================= -->
+    <section class="hero" id="home">
+      <svg class="hero-waves" viewBox="0 0 1200 520" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 0H520C430 70 300 40 210 110C130 172 60 150 0 210Z" fill="#dce6ff" opacity=".75"/>
+        <path d="M0 330C120 270 230 380 380 330C520 284 600 400 760 360C900 326 1040 250 1200 300V520H0Z" fill="#e4ecff" opacity=".7"/>
+        <path d="M0 410C150 360 300 450 470 410C640 370 760 440 920 410C1040 388 1130 350 1200 370V520H0Z" fill="#d8e4ff" opacity=".6"/>
+      </svg>
+
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <span class="hello-pill">
+            <span class="star"><svg viewBox="0 0 24 24"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span>
+            Hello, I am
+          </span>
+
+          <h1>Precious <span>Mchunu</span></h1>
+          <p class="role-line">Software Development / IT Support / Networking</p>
+
+          <p class="hero-copy">
+            I am a final-year IT student who loves building secure, full-stack applications.
+            I focus on clean database design, robust backend logic, and intuitive mobile interfaces.
+            I am looking for a graduate role where I can apply my skills in C#, ASP.NET Core, and Flutter
+            to real-world business problems.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-dark" href="#projects">
+              View My Projects
+              <svg class="ic" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a class="btn btn-light" href="#contact">
+              <svg class="ic" viewBox="0 0 24 24" style="fill:currentColor;stroke:none"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7.5 8.5 6 8.5-6" fill="none" stroke="#fff" stroke-width="1.8"/></svg>
+              Get in Touch
+            </a>
           </div>
 
-          <div class="hero-visual">
-            <div class="portrait-frame">
-              <img class="profile-photo" src="profile.jpeg" alt="Precious Mchunu at the Central University of Technology">
-            </div>
-            <div class="availability-pill"><span></span>Open to internships</div>
+          <div class="socials">
+            <a href="https://github.com/preciousmchunu423" target="_blank" rel="noreferrer" aria-label="GitHub"><svg><use href="#i-github"/></svg></a>
+            <!-- Replace the link below with your own LinkedIn profile URL -->
+            <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><svg><use href="#i-linkedin"/></svg></a>
+            <a href="mailto:preciousmchunu423@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><use href="#i-mail"/></svg></a>
           </div>
         </div>
-      </section>
 
-      <section class="screen content-screen projects-screen" id="projects" aria-labelledby="projects-title">
-        <div class="section-inner">
-          <div class="section-heading">
-            <p class="eyebrow">Selected work</p>
-            <h2 id="projects-title">Projects</h2>
-            <p>Projects from my IT diploma at the Central University of Technology.<br>Source code is on GitHub.</p>
+        <div class="hero-visual">
+          <div class="portrait-circle">
+            <img src="profile.jpeg" alt="Portrait of Precious Mchunu">
+          </div>
+          <div class="dots dots-hero" aria-hidden="true">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="about" id="about">
+      <div class="wrap about-grid">
+
+        <div class="about-text reveal">
+          <span class="accent-line"></span>
+          <h2 class="sec-title">About <span>Me</span></h2>
+          <p class="sec-sub">Get to know me</p>
+
+          <p>
+            I am a final-year IT student who loves building secure, full-stack applications.
+            I focus on clean database design, robust backend logic, and intuitive mobile interfaces.
+            I am looking for a graduate role where I can apply my skills in C#, ASP.NET Core, and Flutter
+            to real-world business problems.
+          </p>
+          <p>
+            My projects range from a role based student management system in C# to a school
+            communication app built with Flutter, ASP.NET Core and Supabase. I work well in a team,
+            using Git branches and code reviews to build and improve software together.
+          </p>
+
+          <a class="btn btn-dark" href="#skills">
+            Learn More
+            <svg class="ic" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+
+        <div class="about-divider" aria-hidden="true"></div>
+
+        <div class="facts reveal">
+          <div class="fact">
+            <span class="fact-ic"><svg class="ic" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12.5V17c3 2.6 9 2.6 12 0v-4.5"/><path d="M22 10v6" fill="none"/></svg></span>
+            <div>
+              <h3>Education</h3>
+              <p>Diploma in Information Technology<br>Central University of Technology, Free State<br>2023 to 2026</p>
+            </div>
           </div>
 
-          <article class="featured-project" aria-labelledby="featured-project-title">
-            <div class="featured-project-copy">
-              <p class="eyebrow">Featured case study · Web application</p>
-              <h3 id="featured-project-title">Student Management System</h3>
-              <p class="featured-project-intro">
-                The challenge: support student, lecturer and administrator workflows in one
-                application, while keeping access appropriate to each role.
-              </p>
-
-              <div class="featured-project-facts">
-                <div>
-                  <span>Architecture</span>
-                  <strong>Layered onion architecture</strong>
-                </div>
-                <div>
-                  <span>Authentication</span>
-                  <strong>ASP.NET Core Identity</strong>
-                </div>
-                <div>
-                  <span>Stack</span>
-                  <strong>C# · MVC · EF Core · SQLite</strong>
-                </div>
-              </div>
-
-              <div class="featured-project-work">
-                <p class="eyebrow">What I built</p>
-                <p>
-                  Role-based access, CRUD workflows, search, sorting, pagination, file uploads
-                  and database migrations—bringing together the core pieces of a maintainable
-                  full-stack app.
-                </p>
-              </div>
-
-              <a class="button button-primary featured-project-link" href="https://github.com/preciousmchunu423/student-management-system" target="_blank" rel="noreferrer">
-                View project repository <span aria-hidden="true">↗</span>
-              </a>
+          <div class="fact">
+            <span class="fact-ic"><svg class="ic" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg></span>
+            <div>
+              <h3>Certifications</h3>
+              <p>IT Essentials: PC Hardware and Software, 2025<br>Introduction to Data Science, 2025<br>Introduction to Cybersecurity, 2026<br>All from Cisco Networking Academy.<br><a href="#certificates" style="font-weight:700">View certificates →</a></p>
             </div>
+          </div>
 
-            <div class="featured-project-panel" aria-label="Illustrative feature map for the Student Management System">
-              <div class="featured-panel-heading">
-                <span class="featured-panel-indicator" aria-hidden="true"></span>
-                <span>CORE WORKFLOWS</span>
-                <span class="featured-panel-index">3 USER ROLES</span>
-              </div>
-              <div class="featured-role-list">
-                <div><span class="featured-role-number">01</span><span>Admin</span><span>Role</span></div>
-                <div><span class="featured-role-number">02</span><span>Lecturer</span><span>Role</span></div>
-                <div><span class="featured-role-number">03</span><span>Student</span><span>Role</span></div>
-              </div>
-              <div class="featured-capability">
-                <span>RECORD MANAGEMENT</span>
-                <div class="featured-capability-tags">
-                  <span>CRUD</span><span>Search</span><span>Sorting</span><span>Pagination</span>
+          <div class="fact">
+            <span class="fact-ic"><svg class="ic" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3" fill="#fff"/></svg></span>
+            <div>
+              <h3>Location</h3>
+              <p>KwaMhlanga, Mpumalanga,<br>South Africa</p>
+            </div>
+          </div>
+
+          <div class="fact">
+            <span class="fact-ic"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20" stroke="#fff"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" stroke="#fff" fill="none"/></svg></span>
+            <div>
+              <h3>Languages</h3>
+              <p>English, IsiZulu</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section class="skills" id="skills">
+      <div class="wrap skills-grid-wrap">
+
+        <div class="reveal">
+          <h2>My <span>Skills</span></h2>
+          <p class="sec-sub">Technologies and tools I work with</p>
+
+          <div class="skill-tiles">
+            <div class="skill-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 21 6.75v10.5L12 22.5 3 17.25V6.75z" fill="#7b4fd0"/><text x="12" y="15.6" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="9.5" fill="#fff">C#</text></svg>C#</div>
+            <div class="skill-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="4" width="22" height="16" rx="3" fill="#2f6fe0"/><text x="12" y="15.2" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="7.4" fill="#fff">.NET</text></svg>ASP.NET Core</div>
+            <div class="skill-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.3 1 4 11.3l3.2 3.2L20.7 1z" fill="#42a5f5"/><path d="M14.3 11 7.2 18.1 10.9 21.8 14.3 18.4 20.7 12z" fill="#42a5f5"/><path d="M10.9 14.5 14.3 18 11 21.3 7.5 17.8z" fill="#0d47a1" opacity=".85"/></svg>Flutter</div>
+            <div class="skill-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5 3 7v10l5 5h9l4-2L11 20 4.5 13.5z" fill="#0d6fb8"/><path d="M5 5 8 2h9l5 5-1 11-2 2-8-8z" fill="#29b6f6"/><path d="M17 2l5 5-9 0z" fill="#01579b"/></svg>Dart</div>
+            <div class="skill-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22.5c-.5.6-1.5.3-1.5-.5v-8.2h8.6c1 0 1.500 1.100.9 1.800z" fill="#3ecf8e" opacity=".75"/><path d="M10.500 1.500c.5-.6 1.500-.3 1.500.5v8.200H3.400c-1 0-1.500-1.100-.9-1.800z" fill="#3ecf8e"/></svg>Supabase</div>
+
+            <div class="skill-tile">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3" fill="#3b82f6"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5c0 1.7-3.6 3-8 3S4 6.7 4 5z" fill="#2563eb"/><path d="M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6c0 1.7-3.6 3-8 3s-8-1.3-8-3z" fill="#1d4ed8"/></svg>
+              SQL
+            </div>
+            <div class="skill-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 11.300 12.700 1a1.500 1.500 0 0 0-2.100 0L8.500 3.100l2.700 2.700a1.800 1.800 0 0 1 2.300 2.300l2.600 2.600a1.800 1.800 0 1 1-1 1L12.600 9.300v6.400a1.800 1.800 0 1 1-1.500 0V9.200a1.800 1.800 0 0 1-1-2.400L7.500 4.100 1 10.600a1.500 1.500 0 0 0 0 2.100L11.300 23a1.500 1.500 0 0 0 2.100 0L23 13.400a1.500 1.500 0 0 0 0-2.100z" fill="#f05133"/></svg>Git</div>
+            <div class="skill-tile">
+              <svg viewBox="0 0 24 24" aria-hidden="true" style="fill:#1d4ed8"><use href="#i-github"/></svg>
+              GitHub
+            </div>
+            <div class="skill-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 24a4 4 0 0 0 4-4v-4H8a4 4 0 0 0 0 8z" fill="#0acf83"/><path d="M4 12a4 4 0 0 1 4-4h4v8H8a4 4 0 0 1-4-4z" fill="#a259ff"/><path d="M4 4a4 4 0 0 1 4-4h4v8H8a4 4 0 0 1-4-4z" fill="#f24e1e"/><path d="M12 0h4a4 4 0 0 1 0 8h-4z" fill="#ff7262"/><circle cx="16" cy="12" r="4" fill="#1abcfe"/></svg>Figma</div>
+            <div class="skill-tile">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#7c3aed" d="M17.6 1.2 8.9 9.1 4.4 5.7 2 6.9v10.2l2.4 1.2 4.5-3.4 8.7 7.9L22 21.6V2.4l-4.4-1.2zM4.4 14.2V9.8l2.9 2.2-2.9 2.2zM17.6 17.2l-6.2-5.2 6.2-5.2v10.4z"/></svg>
+              Visual Studio
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-art reveal" aria-hidden="true">
+          <svg viewBox="0 0 320 240">
+            <ellipse cx="160" cy="130" rx="150" ry="104" fill="#dde8ff" opacity=".8"/>
+            <!-- laptop -->
+            <path d="M70 195 100 80 232 70 246 188Z" fill="#12214f"/>
+            <path d="M80 186 106 90 224 82 236 180Z" fill="#0d2a78"/>
+            <path d="M138 112 118 134 138 156" fill="none" stroke="#3b82f6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M178 112 198 134 178 156" fill="none" stroke="#3b82f6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M164 108 152 160" fill="none" stroke="#3b82f6" stroke-width="6" stroke-linecap="round"/>
+            <path d="M44 196H262L286 214H20Z" fill="#c9d3ec"/>
+            <path d="M20 214H286L280 220H26Z" fill="#9aa8cc"/>
+            <!-- plant -->
+            <path d="M268 150C262 120 262 98 272 76C282 96 284 124 278 152Z" fill="#2f9e6a"/>
+            <path d="M276 156C290 132 304 122 316 124C312 142 298 156 280 162Z" fill="#43b97f"/>
+            <path d="M268 156C256 134 244 124 232 128C236 144 250 158 266 164Z" fill="#2a8a5c"/>
+            <path d="M258 160H298L292 206H264Z" fill="#12214f"/>
+          </svg>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section class="projects" id="projects">
+      <div class="wrap">
+
+        <div class="center-head reveal">
+          <h2 class="sec-title">My <span>Projects</span></h2>
+          <p class="sec-sub">A selection of my academic and personal projects</p>
+        </div>
+
+        <div class="project-grid">
+
+          <!-- Student Management System -->
+          <article class="project-card reveal">
+            <div class="project-shot" aria-hidden="true">
+              <div class="mock-dash">
+                <div class="mock-side"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                <div class="mock-main">
+                  <div class="mock-bar"></div>
+                  <div class="mock-cards"><span></span><span></span><span></span></div>
+                  <div class="mock-line"></div>
+                  <div class="mock-line short"></div>
                 </div>
               </div>
-              <div class="featured-panel-footer">
-                <span>SECURE ACCESS</span>
-                <span>ASP.NET CORE IDENTITY</span>
+            </div>
+            <div class="project-body">
+              <h3>Student Management System</h3>
+              <p>A role-based student management application with secure access and structured data.</p>
+              <ul class="chips"><li>C#</li><li>ASP.NET Core MVC</li><li>EF Core</li><li>SQLite</li></ul>
+              <div class="project-actions">
+                <a class="btn btn-dark" href="https://github.com/preciousmchunu423/student-management-system" target="_blank" rel="noreferrer">
+                  View Project <svg class="ic" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                </a>
+                <a class="gh-link" href="https://github.com/preciousmchunu423/student-management-system" target="_blank" rel="noreferrer">
+                  <svg><use href="#i-github"/></svg>GitHub
+                </a>
               </div>
             </div>
           </article>
 
-          <div class="project-grid">
-            <article class="project-card">
-              <div class="gradient-rule"></div>
-              <p class="eyebrow">01 / Group project</p>
+          <!-- Skool-Comm -->
+          <article class="project-card reveal">
+            <div class="project-shot">
+              <img src="assets/projects/skool-comm/behavioural-points-web.png" alt="Skool-Comm web portal screenshot" loading="lazy">
+            </div>
+            <div class="project-body">
               <h3>Skool-Comm</h3>
-              <p>
-                A parent and teacher communication portal for a primary school, with a Flutter
-                mobile app and an ASP.NET Core web app sharing one Supabase backend.
-              </p>
-              <ul class="project-contributions">
-                <li><strong>Database Architecture:</strong> Designed the relational schema in Supabase and implemented <strong>Row Level Security (RLS)</strong> so parents can only query their own child's data.</li>
-                <li><strong>Secure Linking System:</strong> Built a <strong>Verification Code system</strong> using PostgreSQL RPCs to automate parent-child linking, remove manual admin approval and prevent duplicate profiles.</li>
-                <li><strong>Mobile Development:</strong> Developed the Flutter parent app, including the registration flow, attendance summary and real-time behavioural tracking dashboard.</li>
-              </ul>
-              <div class="project-screenshots" aria-label="Skool-Comm web and mobile app screenshots">
-                <p class="eyebrow">Screenshots · Web and mobile</p>
-                <div class="screenshot-grid">
-                  <figure class="project-screenshot">
-                    <a href="assets/projects/skool-comm/behavioural-points-web.png" target="_blank" rel="noreferrer">
-                      <img src="assets/projects/skool-comm/behavioural-points-web.png" alt="Skool-Comm web portal showing the behavioural points entry form and learner behaviour sheet">
-                    </a>
-                    <figcaption>Web portal · Behavioural points</figcaption>
-                  </figure>
-                  <figure class="project-screenshot">
-                    <a href="assets/projects/skool-comm/announcements-web.png" target="_blank" rel="noreferrer">
-                      <img src="assets/projects/skool-comm/announcements-web.png" alt="Skool-Comm web portal showing the announcement form and recent announcements">
-                    </a>
-                    <figcaption>Web portal · Announcements</figcaption>
-                  </figure>
-                  <figure class="project-screenshot">
-                    <a href="assets/projects/skool-comm/behavioural-points-mobile.png" target="_blank" rel="noreferrer">
-                      <img src="assets/projects/skool-comm/behavioural-points-mobile.png" alt="Skool-Comm mobile app showing a learner's behavioural points and offence history">
-                    </a>
-                    <figcaption>Mobile app · Behavioural points</figcaption>
-                  </figure>
-                  <figure class="project-screenshot">
-                    <a href="assets/projects/skool-comm/messages-mobile.png" target="_blank" rel="noreferrer">
-                      <img src="assets/projects/skool-comm/messages-mobile.png" alt="Skool-Comm mobile app showing the school messages inbox">
-                    </a>
-                    <figcaption>Mobile app · Messages</figcaption>
-                  </figure>
-                  <figure class="project-screenshot">
-                    <a href="assets/projects/skool-comm/reminders-mobile.png" target="_blank" rel="noreferrer">
-                      <img src="assets/projects/skool-comm/reminders-mobile.png" alt="Skool-Comm mobile app showing an upcoming school graduation reminder">
-                    </a>
-                    <figcaption>Mobile app · Reminders</figcaption>
-                  </figure>
-                </div>
+              <p>A school communication platform connecting parents and teachers.</p>
+              <ul class="chips"><li>Flutter</li><li>Dart</li><li>ASP.NET Core</li><li>Supabase</li></ul>
+              <div class="project-actions">
+                <a class="btn btn-dark" href="https://github.com/Itshepeleng/SKOOL-COMM" target="_blank" rel="noreferrer">
+                  View Project <svg class="ic" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                </a>
+                <a class="gh-link" href="https://github.com/Itshepeleng/SKOOL-COMM" target="_blank" rel="noreferrer">
+                  <svg><use href="#i-github"/></svg>GitHub
+                </a>
               </div>
-              <ul class="tag-list">
-                <li>Flutter</li>
-                <li>Dart</li>
-                <li>ASP.NET Core</li>
-                <li>Supabase</li>
-              </ul>
-              <a class="button button-outline project-link" href="https://github.com/Itshepeleng/SKOOL-COMM" target="_blank" rel="noreferrer">View on GitHub</a>
-            </article>
-
-            <article class="project-card">
-              <div class="gradient-rule"></div>
-              <p class="eyebrow">02 / Group project · GROUP_W</p>
-              <h3>Student Assistant Application</h3>
-              <p>
-                A Flutter app for students to submit, view and manage student-assistant
-                applications, with a separate admin dashboard for reviewing applications.
-                Supabase handles sign-in and student/admin roles.
-              </p>
-              <p class="project-detail">
-                My contributions: application form, application detail and edit screens, login
-                flow, student dashboard and app theme.
-              </p>
-              <ul class="tag-list">
-                <li>Flutter</li>
-                <li>Dart</li>
-                <li>Supabase</li>
-                <li>Provider</li>
-                <li>MVVM</li>
-              </ul>
-              <a class="button button-outline project-link" href="https://github.com/avhasei47/GROUP_W" target="_blank" rel="noreferrer">View group repository</a>
-            </article>
-          </div>
-
-        </div>
-      </section>
-
-      <section class="screen content-screen skills-screen" id="skills" aria-labelledby="skills-title">
-        <div class="section-inner">
-          <div class="section-heading">
-            <p class="eyebrow">What I work with</p>
-            <h2 id="skills-title">Skills</h2>
-            <p>
-              C# and Dart are my main languages, with a little JavaScript. These are the languages,
-              frameworks and tools I have used across my diploma projects.
-            </p>
-          </div>
-
-          <div class="skills-grid">
-            <article class="info-card">
-              <p class="eyebrow">Languages</p>
-              <p class="micro-label">Main</p>
-              <ul class="tag-list"><li class="tag-highlight">C#</li><li class="tag-highlight">Dart</li></ul>
-              <p class="micro-label">Also</p>
-              <ul class="tag-list"><li>SQL</li><li>HTML</li><li>CSS</li><li>JavaScript (basics)</li></ul>
-              <p class="card-copy">Used in Skool-Comm, the Student Management System and the Student Assistant Application.</p>
-            </article>
-
-            <article class="info-card">
-              <p class="eyebrow">Frameworks</p>
-              <ul class="tag-list"><li>ASP.NET Core MVC</li><li>Entity Framework Core</li><li>Flutter</li></ul>
-              <p class="card-copy">Web apps with ASP.NET Core and mobile apps with Flutter.</p>
-            </article>
-
-            <article class="info-card">
-              <p class="eyebrow">Databases</p>
-              <ul class="tag-list"><li>Supabase (PostgreSQL)</li><li>SQLite</li><li>SQL</li></ul>
-              <p class="card-copy">Schema design from an ERD, migrations and relational modelling.</p>
-            </article>
-
-            <article class="info-card">
-              <p class="eyebrow">Architecture and practices</p>
-              <ul class="tag-list">
-                <li>OOP</li><li>MVC</li><li>MVVM</li><li>Onion architecture</li>
-                <li>REST</li><li>CRUD</li><li>Authentication</li><li>Role based access</li>
-              </ul>
-            </article>
-
-            <article class="info-card">
-              <p class="eyebrow">Networking and systems</p>
-              <ul class="tag-list">
-                <li>CCNA Introduction to Networks</li><li>Cisco Packet Tracer</li>
-                <li>Linux</li><li>Troubleshooting</li>
-              </ul>
-            </article>
-
-            <article class="info-card">
-              <p class="eyebrow">Tools</p>
-              <ul class="tag-list">
-                <li>Visual Studio 2022</li><li>Git</li><li>GitHub</li><li>Figma</li>
-                <li>Microsoft Project</li>
-              </ul>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="screen content-screen about-screen" id="about" aria-labelledby="about-title">
-        <div class="section-inner">
-          <div class="about-copy">
-            <p class="eyebrow">Get to know me</p>
-            <h2 id="about-title">About</h2>
-            <p class="about-lead">
-              I am a final-year IT student who loves building secure, full-stack applications.
-              I focus on clean database design, robust backend logic, and intuitive mobile
-              interfaces. I am looking for a graduate role where I can apply my skills in C#,
-              ASP.NET Core, and Flutter to real-world business problems.
-            </p>
-            <p>
-              My projects range from a role based student management system in C# to a school
-              communication app built with Flutter, ASP.NET Core and Supabase. I work well in a
-              team, using Git branches and code reviews to build and improve software together.
-            </p>
-
-            <article class="info-card education-card">
-              <p class="eyebrow">Education</p>
-              <h3>Diploma in Information Technology</h3>
-              <p>Central University of Technology, Free State<br>2023 to 2026</p>
-            </article>
-
-            <article class="info-card certifications-summary">
-              <p class="eyebrow">Certifications</p>
-              <ul>
-                <li>IT Essentials: PC Hardware and Software, 2025</li>
-                <li>Introduction to Data Science, 2025</li>
-                <li>Introduction to Cybersecurity, 2026</li>
-              </ul>
-              <p class="card-copy">All from Cisco Networking Academy.</p>
-              <a class="text-link" href="#certificates">View certificates <span aria-hidden="true">→</span></a>
-            </article>
-          </div>
-
-        </div>
-      </section>
-
-      <section class="screen content-screen certificates-screen" id="certificates" aria-labelledby="certificates-title">
-        <div class="section-inner">
-          <div class="section-heading">
-            <p class="eyebrow">Learning in progress</p>
-            <h2 id="certificates-title">Certificates</h2>
-            <p>Certificates from Cisco Networking Academy. Use the controls to browse the collection.</p>
-          </div>
-
-          <div class="certificate-carousel" aria-roledescription="carousel" aria-label="Cisco Networking Academy certificates">
-            <div class="certificate-details">
-              <p class="eyebrow" id="certificate-counter" aria-live="polite"></p>
-              <h3 id="certificate-name"></h3>
-              <p class="certificate-issuer" id="certificate-issuer"></p>
-              <p class="certificate-description">A learning milestone in technology, computing and digital safety.</p>
-              <div class="carousel-controls">
-                <button class="carousel-arrow" type="button" data-direction="-1" aria-label="Previous certificate">←</button>
-                <button class="carousel-arrow" type="button" data-direction="1" aria-label="Next certificate">→</button>
-                <button class="carousel-toggle" type="button" aria-pressed="false">Pause slideshow</button>
-              </div>
-              <div class="carousel-dots" role="group" aria-label="Choose a certificate"></div>
             </div>
+          </article>
 
-            <div class="certificate-preview-wrap">
-              <div class="certificate-stage" tabindex="0" aria-label="Certificate preview. Use left and right arrow keys to change slides.">
-                <img class="certificate-image" src="it-essentials-preview.png" alt="IT Essentials: PC Hardware and Software certificate">
+          <!-- EduTutors -->
+          <article class="project-card reveal">
+            <div class="project-shot">
+              <img src="assets/projects/edututors/welcome-screen.png" alt="EduTutors welcome screen" loading="lazy">
+            </div>
+            <div class="project-body">
+              <h3>EduTutors</h3>
+              <p>A mobile-first educational tutoring platform for learners, parents and tutors.</p>
+              <ul class="chips"><li>Flutter</li><li>Dart</li><li>Supabase</li><li>PostgreSQL</li></ul>
+              <div class="project-actions">
+                <a class="btn btn-dark" href="https://6b07120d5cf65cddc9ff7414--edututors-3oi4.netlify.app" target="_blank" rel="noreferrer">
+                  View Project <svg class="ic" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                </a>
+                <a class="gh-link" href="https://github.com/preciousmchunu423/EduTutors" target="_blank" rel="noreferrer">
+                  <svg><use href="#i-github"/></svg>GitHub
+                </a>
               </div>
-              <a class="certificate-open" href="it-essentials.pdf" target="_blank" rel="noreferrer">Open certificate in a new tab <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CERTIFICATES ================= -->
+    <section class="certs" id="certificates">
+      <div class="wrap">
+
+        <div class="center-head reveal">
+          <h2 class="sec-title">My <span>Certificates</span></h2>
+          <p class="sec-sub">My achievements and certifications</p>
+        </div>
+
+        <div class="carousel reveal" aria-roledescription="carousel" aria-label="My certificates">
+          <button class="arrow prev" type="button" aria-label="Previous certificate">
+            <svg class="ic" viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+
+          <div class="carousel-viewport">
+            <div class="carousel-track">
+
+              <a class="cert-card" href="it-essentials.pdf" target="_blank" rel="noreferrer" aria-label="Open Cisco IT Essentials certificate">
+                <img src="it-essentials-preview.png" alt="Cisco Networking Academy IT Essentials certificate" loading="lazy">
+              </a>
+
+              <a class="cert-card" href="data-science.pdf" target="_blank" rel="noreferrer" aria-label="Open Data Science certificate">
+                <img src="data-science-preview.png" alt="Introduction to Data Science certificate" loading="lazy">
+              </a>
+
+              <a class="cert-card" href="cybersecurity.pdf" target="_blank" rel="noreferrer" aria-label="Open Cybersecurity certificate">
+                <img src="cybersecurity-preview.png" alt="Introduction to Cybersecurity certificate" loading="lazy">
+              </a>
+
             </div>
           </div>
-        </div>
-      </section>
 
-      <section class="screen content-screen contact-screen" id="contact" aria-labelledby="contact-title">
-        <div class="section-inner">
-          <aside class="info-card contact-card">
-            <p class="eyebrow">Contact</p>
-            <h2 id="contact-title">Get in touch</h2>
-            <p>Open to internships and entry level developer roles. The quickest way to reach me is email.</p>
-            <div class="contact-actions">
-              <a class="button button-primary" href="mailto:preciousmchunu423@gmail.com">Email me</a>
-              <a class="button button-outline cv-link" href="PreciousMchunuCV.pdf" download>Download CV</a>
-            </div>
-            <address>
+          <button class="arrow next" type="button" aria-label="Next certificate">
+            <svg class="ic" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+
+          <div class="carousel-dots" role="group" aria-label="Choose certificates"></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="contact" id="contact">
+      <div class="wrap contact-grid">
+
+        <div class="reveal">
+          <span class="accent-line"></span>
+          <h2>Contact Me</h2>
+          <p class="tagline">Let's work together!</p>
+
+          <ul class="contact-list">
+            <li>
+              <span class="circle"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
               <a href="mailto:preciousmchunu423@gmail.com">preciousmchunu423@gmail.com</a>
+            </li>
+            <li>
+              <span class="circle"><svg class="ic" viewBox="0 0 24 24" style="fill:currentColor;stroke:none"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
               <a href="tel:+27646479897">064 647 9897</a>
-              <a href="https://github.com/preciousmchunu423" target="_blank" rel="noreferrer">github.com/preciousmchunu423</a>
+            </li>
+            <li>
+              <span class="circle"><svg class="ic" viewBox="0 0 24 24" style="fill:currentColor;stroke:none"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3" fill="#2563eb"/></svg></span>
               <span>KwaMhlanga, Mpumalanga, South Africa</span>
-            </address>
-            <p class="languages-note">Languages: English, IsiZulu</p>
-          </aside>
+            </li>
+          </ul>
         </div>
-      </section>
-    </main>
 
-    <footer class="site-footer">
-      <p>Precious Mchunu</p>
-    </footer>
-  </body>
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <input type="text" id="cf-name" name="name" placeholder="Your Name" aria-label="Your Name" required>
+          <input type="email" id="cf-email" name="email" placeholder="Your Email" aria-label="Your Email" required>
+          <input class="full" type="text" id="cf-subject" name="subject" placeholder="Subject" aria-label="Subject">
+          <textarea class="full" id="cf-message" name="message" placeholder="Your Message" aria-label="Your Message" required></textarea>
+          <button class="btn btn-blue" type="submit">
+            <svg class="ic" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4Z" fill="currentColor"/><path d="M22 2 11 13"/></svg>
+            Send Message
+          </button>
+          <p class="form-note" id="form-note" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="dots dots-contact" aria-hidden="true">
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>© <span id="year">2026</span> Precious Mchunu. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="https://github.com/preciousmchunu423" target="_blank" rel="noreferrer"><svg><use href="#i-github"/></svg>GitHub</a>
+        <!-- Replace the link below with your own LinkedIn profile URL -->
+        <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer"><svg><use href="#i-linkedin"/></svg>LinkedIn</a>
+        <a href="mailto:preciousmchunu423@gmail.com"><svg viewBox="0 0 24 24"><use href="#i-mail"/></svg>Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+
+</body>
 </html>
